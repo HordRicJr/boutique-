@@ -1,0 +1,16 @@
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\Boutique.java
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\entitie\Achat.java
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\entitie\Categorie.java
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\entitie\Client.java
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\entitie\Employe.java
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\entitie\Personne.java
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\entitie\Produit.java
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\entitie\ProduitAchete.java
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\service\AchatService.java
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\service\CategorieService.java
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\service\ClientService.java
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\service\EmployeService.java
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\service\GenericService.java
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\service\PersonneService.java
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\service\ProduitAcheteService.java
+D:\Java\boutique\src\main\java\tg\univlome\epl\dad\boutique\service\ProduitService.java
